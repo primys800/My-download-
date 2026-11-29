@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111512">
+<title>CASKAD — Завантаження</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111512;
+  color: #f2f2ec;
+  min-height: 100vh;
+}
+
+header {
+  padding: 25px 8%;
+  border-bottom: 1px solid #30382e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 5px;
+  color: #b0c47b;
+}
+
+.version {
+  color: #aab19f;
+  font-size: 13px;
+}
+
+main {
+  max-width: 850px;
+  margin: 90px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.tag {
+  color: #b0c47b;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: clamp(48px, 10vw, 90px);
+  margin: 20px 0;
+  letter-spacing: 8px;
+}
+
+.description {
+  color: #aab19f;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 580px;
+  margin: auto;
+}
+
+.download {
+  display: inline-block;
+  margin: 40px 0 15px;
+  padding: 20px 55px;
+  background: #b0c47b;
+  color: #111512;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 2px;
+  border-radius: 8px;
+  transition: .2s;
+}
+
+.download:hover {
+  background: #c8d99a;
+  transform: translateY(-3px);
+}
+
+.info {
+  color: #858e80;
+  font-size: 13px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 75px;
+}
+
+.feature {
+  background: #1d241e;
+  border: 1px solid #343e31;
+  padding: 25px 12px;
+  border-radius: 12px;
+}
+
+.feature h3 {
+  color: #b0c47b;
+}
+
+.feature p {
+  color: #aab19f;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.install {
+  text-align: left;
+  margin-top: 65px;
+  padding: 30px;
+  background: #1d241e;
+  border-radius: 12px;
+  line-height: 1.9;
+}
+
+.install h2 {
+  color: #b0c47b;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777f72;
+  border-top: 1px solid #30382e;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  main { margin: 55px auto; }
+  .features { grid-template-columns: 1fr; }
+  h1 { letter-spacing: 4px; }
+  .download { padding: 18px 30px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">CASKAD</div>
+  <div class="version">ANDROID APPLICATION</div>
+</header>
+
+<main>
+  <div class="tag">OFFICIAL APPLICATION</div>
+
+  <h1>CASKAD</h1>
+
+  <p class="description">
+    Ласкаво просимо до CASKAD.
+    Завантажуйте офіційний Android-додаток
+    та користуйтеся його можливостями
+    на своєму смартфоні.
+  </p>
+
+  <a class="download"
+     href="https://github.com/primys800/My-download/releases/latest/download/Caskad.apk">
+     ↓ ЗАВАНТАЖИТИ APK
+  </a>
+
+  <div class="info">
+    Версія 2.0 · Android · APK
+  </div>
+
+  <section class="features">
+    <div class="feature">
+      <h3>01</h3>
+      <p>Зручний мобільний формат</p>
+    </div>
+    <div class="feature">
+      <h3>02</h3>
+      <p>Актуальні оновлення</p>
+    </div>
+    <div class="feature">
+      <h3>03</h3>
+      <p>Просте встановлення</p>
+    </div>
+  </section>
+
+  <section class="install">
+    <h2>Як встановити CASKAD?</h2>
+    <p>
+      1. Натисніть кнопку завантаження.<br>
+      2. Дочекайтеся завантаження APK.<br>
+      3. Відкрийте завантажений файл.<br>
+      4. Дозвольте встановлення з цього джерела,
+      якщо Android попросить.<br>
+      5. Встановіть програму та відкрийте її.
+    </p>
+  </section>
+</main>
+
+<footer>
+  © 2026 CASKAD · Official Android Application
+</footer>
+
+</body>
+</html>
